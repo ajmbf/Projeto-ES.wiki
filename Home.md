@@ -18,12 +18,12 @@
 <p> - CRIAÇÃO DE HISTORIAS DE USUÁRIO: Ighor criou as HU's do sistema. </p>
 <p> - CRIAÇÃO DE MOCKUPS E TELAS: Tomáz criou algumas telas do sistema. </p>
 
-##### **O QUE NÃO FOI FEITO?**
+#### **O QUE NÃO FOI FEITO?**
 <p> </p>
 <p> - CRIAÇÃO DE TESTES: Não houve o aprofundamento necessário a tempo nas ferramentas. </p>
 <p> - CRIAÇÃO DE ALGUNS MODELS NECESSÁRIOS AO SISTEMA E VIEWS </p>
-<p> </p>
-###### **O QUE ESTÁ PLANEJADO PARA PRÓXIMA ITERAÇÃO:**
+
+#### **O QUE ESTÁ PLANEJADO PARA PRÓXIMA ITERAÇÃO:**
 <p> </p>
 <p> TESTES </p>
 <p> FINALIZAR MODELS, VIEWS E CONTROLLERS </p>
