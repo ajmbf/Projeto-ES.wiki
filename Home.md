@@ -17,7 +17,7 @@
 <p> - INICIO DO DESENVOLVIMENTO: Tomáz preferiu dar inicio ao desenvolvimento, visto ser uma área que ele já atua e não teria tempo nas semanas seguintes para outras atividades. </p>
 <p> - CRIAÇÃO DE HISTORIAS DE USUÁRIO: Ighor criou as HU's do sistema. </p>
 <p> - CRIAÇÃO DE MOCKUPS E TELAS: Tomáz criou algumas telas do sistema. </p>
-<p> </p>
+
 ##### **O QUE NÃO FOI FEITO?**
 <p> </p>
 <p> - CRIAÇÃO DE TESTES: Não houve o aprofundamento necessário a tempo nas ferramentas. </p>
