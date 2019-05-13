@@ -3,12 +3,12 @@
 
 
 #### **O QUE ESTAVA PLANEJADO?**
-<p> 1: Realizar Products Backlogs (Ighor e Tomáz) </p>
-<p> 2: Inicio Desenvolvimento (Tomáz e Ighor) </p>
-<p> 3: Historias de Usuário (Ighor e Adauto) </p>
-<p> 4: Criação de Testes (Ighor) </p>
-<p> 5: Criação de Mockup(Tomáz) </p>
-<p> 6: Deploy (Tomáz) </p>
+<p> 1: Realizar Products Backlogs  </p>
+<p> 2: Inicio Desenvolvimento  </p>
+<p> 3: Historias de Usuário  </p>
+<p> 4: Criação de Testes  </p>
+<p> 5: Criação de Mockup </p>
+<p> 6: Deploy </p>
 
 #### **O QUE FOI REALIZADO?**
 <p> </p>
