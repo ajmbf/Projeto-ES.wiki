@@ -1,16 +1,14 @@
 # **POST MORTEM DA ITERAÇÃO 1**
 <p> </p>
 
-## **PERÍODO: 10/04 a 06/05**
-<p> </p>
 
-### **O QUE ESTAVA PLANEJADO?**
-<p> 1: REALIZAR PRODUCTS BACKLOGS (IGHOR E TOMÁZ) </p>
-<p> 2: INICIO DESENVOLVIMENTO (TOMÁZ) </p>
-<p> 3: HISTORIAS DE USUÁRIO (IGHOR) </p>
-<p> 4: CRIAÇÃO DE TESTES (IGHOR) </p>
-<p> 5: CRIAÇÃO DE MOCKUPS(TOMÁZ) </p>
-<p> 6: DEPLOY (TOMÁZ) </p>
+#### **O QUE ESTAVA PLANEJADO?**
+<p> 1: Realizar Products Backlogs (Ighor e Tomáz) </p>
+<p> 2: Inicio Desenvolvimento (Tomáz) </p>
+<p> 3: Historias de Usuário (Ighor) </p>
+<p> 4: Criação de Testes (Ighor) </p>
+<p> 5: Criação de Mockup(Tomáz) </p>
+<p> 6: Deploy (Tomáz) </p>
 
 #### **O QUE FOI REALIZADO?**
 <p> </p>
