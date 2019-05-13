@@ -4,8 +4,8 @@
 
 #### **O QUE ESTAVA PLANEJADO?**
 <p> 1: Realizar Products Backlogs (Ighor e Tomáz) </p>
-<p> 2: Inicio Desenvolvimento (Tomáz) </p>
-<p> 3: Historias de Usuário (Ighor) </p>
+<p> 2: Inicio Desenvolvimento (Tomáz e Ighor) </p>
+<p> 3: Historias de Usuário (Ighor e Adauto) </p>
 <p> 4: Criação de Testes (Ighor) </p>
 <p> 5: Criação de Mockup(Tomáz) </p>
 <p> 6: Deploy (Tomáz) </p>
@@ -23,7 +23,15 @@
 
 #### **O QUE ESTÁ PLANEJADO PARA PRÓXIMA ITERAÇÃO:**
 <p> </p>
-<p> - TESTES </p>
 <p> - FINALIZAR MODELS, VIEWS E CONTROLLERS </p>
 <p> - INTEGRAÇÃO DE CÓDIGO, TESTES </p>
+<p> - Aprendizado de ferramentas como React e Heroku </p>
+<p> - Continuação dos testes com cucumber e capybara </p>
+
+#### **LIÇÕES APRENDIDAS/PROBLEMAS ENCONTRADOS:**
+<p> </p>
+<p> - Pouco conhecimento em Rails </p>
+<p> - Problema de saída de membros não previsto </p>
+<p> - Começo tardio do desenvolvimento </p>
+
 
