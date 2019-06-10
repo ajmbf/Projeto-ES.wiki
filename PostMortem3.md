@@ -14,24 +14,24 @@
 
 #### **O QUE FOI REALIZADO?**
 <p> </p>
-<p> - Finalização de Casa de abrigo e Animais. IGHOR </p>
-<p> - Iniciar Formulário de interesse de adoção. TOMÁZ </p>
-<p> - Definições de controle de acesso.   </p> TOMÁZ
-<p> - Iniciar solicitações de adoção.   </p> IGHOR
+<p> - Finalização de Casa de abrigo e Animais. (IGHOR) </p>
+<p> - Iniciar Formulário de interesse de adoção. (TOMÁZ) </p>
+<p> - Definições de controle de acesso. (TOMÁZ)   </p> 
+<p> - Iniciar solicitações de adoção. (IGHOR)  </p> 
 
 #### **O QUE NÃO FOI FEITO?**
 <p> </p>
-<p> - Integração com o heroku. IGHOR E TOMÁZ </p>
-<p> - Front-End. TOMÁZ  </p>
+<p> - Integração com o heroku. (IGHOR E TOMÁZ) </p>
+<p> - Front-End. (TOMÁZ)  </p>
 <p> - Melhor Organização da equipe.  </p>
 
 #### **O QUE ESTÁ PLANEJADO PARA PRÓXIMA ITERAÇÃO:**
 <p> </p>
-<p> - Integração Heroku. IGHOR E TOMÁZ </p>
-<p> - Finalizar FRONT-END. TOMÁZ </p>
-<p> - Finalizar formulário de interesse e solicitações. </p>
-<p> - Inserir fotos. IGHOR </p>
-<p> - Finalizar testes. IGHOR e TOMÁZ </p>
+<p> - Integração Heroku. (IGHOR E TOMÁZ) </p>
+<p> - Finalizar FRONT-END. (TOMÁZ) </p>
+<p> - Finalizar formulário de interesse e solicitações. (IGHOR) </p>
+<p> - Inserir fotos. (IGHOR) </p>
+<p> - Finalizar testes. (IGHOR e TOMÁZ) </p>
 
 #### **LIÇÕES APRENDIDAS/PROBLEMAS ENCONTRADOS:**
 <p> </p>
